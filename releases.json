@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-12T04:03:28Z",
+  "repo": "1kk449/AJPL-Launcher",
+  "releases": [
+    {
+      "tag": "v1.0.2-beta",
+      "name": "AJPL Launcher Beta 1.0.2",
+      "body": "Updated version update detection更新版本检测",
+      "prerelease": true,
+      "publishedAt": "2026-12-12T03:47:10Z",
+      "url": "https://github.com/1kk449/AJPL-Launcher/releases/tag/v1.0.2-beta",
+      "installer": {
+        "name": "AJPL.v1.0.2-beta_Setup-Windows-x64.exe",
+        "url": "https://github.com/1kk449/AJPL-Launcher/releases/download/v1.0.2-beta/AJPL.v1.0.2-beta_Setup-Windows-x64.exe",
+        "size": 13702374,
+        "sha256": "d0405f74aa4f802ff278016fafe10879f4a34916b974c59cbf5121a997120df3"
+      }
+    },
+    {
+      "tag": "v1.0.1-beta",
+      "name": "AJPL Launcher Beta 1.0.1",
+      "body": "",
+      "prerelease": true,
+      "publishedAt": "2026-12-11T13:27:18Z",
+      "url": "https://github.com/1kk449/AJPL-Launcher/releases/tag/v1.0.1-beta",
+      "installer": {
+        "name": "AJPL.v1.0.1-beta_Setup-Windows-x64.exe",
+        "url": "https://github.com/1kk449/AJPL-Launcher/releases/download/v1.0.1-beta/AJPL.v1.0.1-beta_Setup-Windows-x64.exe",
+        "size": 13443808,
+        "sha256": "6aee6e26fb3dc7bada7efbbf6590154da741390c609b8238080ef52807f34511"
+      }
+    }
+  ]
+}

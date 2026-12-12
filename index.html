@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AJPL — Amethyst Java Portable Launcher</title>
+<meta name="description" content="AJPL 是一款 Windows 平台的 Minecraft Java 版启动器。深色紫水晶主题，支持微软与离线登录、版本库、启动前文件补全、原版下载与 Modrinth 资源。">
+<meta name="theme-color" content="#08070C">
+<meta property="og:title" content="AJPL — Amethyst Java Portable Launcher">
+<meta property="og:description" content="深色紫水晶主题的 Minecraft Java 版启动器，开源、无广告。">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="glow glow-a" aria-hidden="true"></div>
+<div class="glow glow-b" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="AJPL 首页">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+      <defs>
+        <linearGradient id="gemA" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#C77DFF"/>
+          <stop offset="1" stop-color="#6B2BB5"/>
+        </linearGradient>
+        <linearGradient id="gemB" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#9D4EDD"/>
+          <stop offset="1" stop-color="#3B1266"/>
+        </linearGradient>
+      </defs>
+      <path d="M16 2 L27 11 L22.5 28 L9.5 28 L5 11 Z" fill="url(#gemB)"/>
+      <path d="M16 2 L21 11 L16 28 L11 11 Z" fill="url(#gemA)" opacity="0.92"/>
+      <path d="M16 2 L21 11 L16 28" fill="#E9CCFF" opacity="0.28"/>
+      <path d="M5 11 L27 11" stroke="#C77DFF" stroke-width="0.8" opacity="0.5"/>
+    </svg>
+    <span class="brand-text">AJPL<em>Launcher</em></span>
+  </a>
+
+  <nav class="nav-links" aria-label="主导航">
+    <a href="#features">功能</a>
+    <a href="#changelog">更新日志</a>
+    <a href="#download">下载</a>
+    <a class="nav-gh" href="https://github.com/1kk449/AJPL-Launcher" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-2.91-.87-2.91-2.9 0-.64.23-1.16.61-1.57-.06-.15-.27-.76.06-1.58 0 0 .51-.16 1.67.62.48-.13.99-.2 1.5-.2s1.02.07 1.5.2c1.16-.79 1.67-.62 1.67-.62.33.82.12 1.43.06 1.58.38.41.61.93.61 1.57 0 2.04-1.13 2.7-2.91 2.9.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      GitHub
+    </a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot-live"></span>WINDOWS · FLUTTER · 开源</p>
+      <h1>紫水晶色的<br><span class="grad">Java 版启动器</span></h1>
+      <p class="lead">AJPL 把版本、账号、下载和修复收进一个界面。深色紫水晶主题，启动前自动补齐缺失文件，不让你对着报错发呆。</p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" id="hero-download" href="https://github.com/1kk449/AJPL-Launcher/releases/latest" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8.2l2.9-2.9 1.1 1.1L8 11.4 3.9 7.4l1.1-1.1L8 9.2V1h0Z"/><path d="M2 12.5h12V14H2z"/></svg>
+          下载 Windows 版
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/1kk449/AJPL-Launcher" target="_blank" rel="noopener">查看源码</a>
+      </div>
+
+      <p class="meta-line" id="hero-meta">Windows 10 / 11 · x64 · 正在获取最新版本…</p>
+
+      <ul class="chips">
+        <li>微软 / 离线登录</li>
+        <li>启动前补全</li>
+        <li>Modrinth</li>
+        <li>自动更新</li>
+      </ul>
+    </div>
+
+    <!-- 启动器界面示意（CSS 绘制，非截图） -->
+    <div class="hero-visual" aria-hidden="true">
+      <div class="mock">
+        <div class="mock-bar">
+          <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+          <span class="mock-title">AJPL · Amethyst Java Portable Launcher</span>
+        </div>
+        <div class="mock-body">
+          <div class="mock-left">
+            <div class="mock-head">
+              <span>版本列表</span>
+              <span class="mini-pill">已固定</span>
+            </div>
+            <div class="mock-rows">
+              <div class="mock-row active">
+                <svg class="mi" viewBox="0 0 16 16"><path d="M8 1 15 5v6l-7 4-7-4V5l7-4Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                <span class="mname">26.2</span><span class="mver">26.2</span>
+              </div>
+              <div class="mock-row">
+                <svg class="mi leaf" viewBox="0 0 16 16"><path d="M3 13C3 6 7 2 14 2c0 7-4 11-11 11Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                <span class="mname">1.21.1-Fabric</span><span class="mver">1.21.1</span>
+              </div>
+              <div class="mock-row">
+                <svg class="mi leaf" viewBox="0 0 16 16"><path d="M3 13C3 6 7 2 14 2c0 7-4 11-11 11Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                <span class="mname">1.20.4-Forge</span><span class="mver">1.20.4</span>
+              </div>
+              <div class="mock-row">
+                <svg class="mi" viewBox="0 0 16 16"><path d="M2 5h12v9H2zM6 5V3h4v2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                <span class="mname">机械动力整合包</span><span class="mver">1.20.1</span>
+              </div>
+            </div>
+            <div class="mock-foot">当前版本：1.21.1-Fabric · 共 12 个实例</div>
+          </div>
+
+          <div class="mock-right">
+            <div class="mock-tabs"><span>正版</span><span class="on">离线</span></div>
+            <svg class="avatar" viewBox="0 0 8 8" shape-rendering="crispEdges">
+              <rect width="8" height="8" fill="#3B2A20"/>
+              <rect x="1" y="0" width="6" height="2" fill="#5A3B23"/>
+              <rect x="1" y="1" width="1" height="2" fill="#5A3B23"/>
+              <rect x="6" y="1" width="1" height="2" fill="#5A3B23"/>
+              <rect x="1" y="2" width="6" height="3" fill="#C99A76"/>
+              <rect x="2" y="3" width="1" height="1" fill="#2A6FA8"/>
+              <rect x="5" y="3" width="1" height="1" fill="#2A6FA8"/>
+              <rect x="3" y="4" width="2" height="1" fill="#A97551"/>
+              <rect x="1" y="5" width="6" height="3" fill="#3C6E9E"/>
+            </svg>
+            <div class="mock-name">myiszanyang</div>
+            <div class="mock-play">启动游戏<small>1.21.1-Fabric</small></div>
+            <div class="mock-two"><span>版本选择</span><span>版本设置</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="visual-tag">界面示意</div>
+    </div>
+  </section>
+
+  <!-- 功能 -->
+  <section class="section wrap" id="features">
+    <div class="sec-head">
+      <p class="kicker">FEATURES</p>
+      <h2>该有的都有，不该有的没有</h2>
+      <p class="sec-sub">没有广告、没有捆绑。只做启动游戏这件事，并且尽量做稳。</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-num">01</div>
+        <h3>两种账号</h3>
+        <p>微软账号走设备码登录，等待页给出重开网页、无痕打开、手动粘贴 refresh_token 三条退路；离线账号按 Java 的 type3 规则生成 UUID。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-num">02</div>
+        <h3>版本库</h3>
+        <p>扫描 <code>.minecraft/versions</code>，自动识别原版、Fabric、Forge、NeoForge、Quilt 与整合包。搜索、版本设置、一键启动，还能把常用版本固定到首页。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-num">03</div>
+        <h3>启动前补全</h3>
+        <p>顺着 <code>inheritsFrom</code> 合并依赖，缺 client jar、libraries、natives、assets、logging 就补上。启动失败之前，先把文件补齐。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-num">04</div>
+        <h3>原版下载</h3>
+        <p>直读 Mojang 的 <code>version_manifest_v2</code>，正式版与快照分开筛。选具体版本后才有下一步，不会把列表堆成一锅粥。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-num">05</div>
+        <h3>Modrinth 资源</h3>
+        <p>模组、资源包、整合包都能下。游戏版本与版本通道两级筛选，选完版本才出现通道，筛掉不兼容的版本再下载。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-num">06</div>
+        <h3>自动更新</h3>
+        <p>从 GitHub Releases 检查新版本，启动时静默查一次，设置页也能手动查。可选接收 beta；更新日志就地展示，点一下跳浏览器下载。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 更新日志 -->
+  <section class="section wrap" id="changelog">
+    <div class="sec-head">
+      <p class="kicker">CHANGELOG</p>
+      <h2>更新日志</h2>
+      <p class="sec-sub">和启动器里看到的是同一份内容，直接来自 GitHub Releases。</p>
+    </div>
+
+    <div class="log-list" id="log-list">
+      <div class="log-empty">正在获取…</div>
+    </div>
+    <p class="log-note" id="log-note" hidden></p>
+
+    <a class="link-more" href="https://github.com/1kk449/AJPL-Launcher/releases" target="_blank" rel="noopener">
+      在 GitHub 查看全部版本 <span aria-hidden="true">→</span>
+    </a>
+  </section>
+
+  <!-- 下载 -->
+  <section class="section wrap" id="download">
+    <div class="download-box">
+      <div class="download-glow" aria-hidden="true"></div>
+      <div class="download-copy">
+        <p class="kicker">DOWNLOAD</p>
+        <h2>下载 AJPL</h2>
+        <p>Windows 10 / 11 · x64。安装包十几 MB，启动器本身不装后台服务，配置和日志都放在用户目录。</p>
+        <div class="download-meta">
+          <span class="ver-pill" id="dl-version">最新版本</span>
+          <span id="dl-size">Windows x64</span>
+        </div>
+        <div class="dl-file" id="dl-file" hidden></div>
+        <div class="hash-row" id="dl-hash" hidden>
+          <span class="hash-label">SHA256</span>
+          <code class="hash-value" id="dl-hash-value"></code>
+          <button class="hash-copy" id="dl-hash-copy" type="button">复制</button>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" id="dl-main" href="https://github.com/1kk449/AJPL-Launcher/releases/latest" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8.2l2.9-2.9 1.1 1.1L8 11.4 3.9 7.4l1.1-1.1L8 9.2V1h0Z"/><path d="M2 12.5h12V14H2z"/></svg>
+            前往下载
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/1kk449/AJPL-Launcher/releases" target="_blank" rel="noopener">所有版本</a>
+        </div>
+        <p class="fineprint">首次启动会在 <code>%APPDATA%\AJPL</code> 生成本地配置与日志。</p>
+        <p class="fineprint">校验完整性：<code>certutil -hashfile AJPL安装包.exe SHA256</code>，输出应与上方一致。</p>
+      </div>
+
+      <div class="download-spec">
+        <div class="spec-row"><span>系统</span><b>Windows 10 / 11</b></div>
+        <div class="spec-row"><span>架构</span><b>x64</b></div>
+        <div class="spec-row"><span>运行环境</span><b>需自备 Java</b></div>
+        <div class="spec-row"><span>安装方式</span><b>exe 安装包</b></div>
+        <div class="spec-row"><span>更新方式</span><b>启动器内检测</b></div>
+        <div class="spec-row"><span>价格</span><b>免费 · 开源</b></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 27 11 22.5 28 9.5 28 5 11Z" fill="#2A1745"/><path d="M16 2 21 11 16 28 11 11Z" fill="#9D4EDD" opacity="0.85"/></svg>
+      <span>AJPL · Amethyst Java Portable Launcher</span>
+    </div>
+    <p class="foot-note">非官方项目，与 Mojang Studios 无隶属关系。Minecraft 是 Mojang Studios 的商标。</p>
+    <div class="foot-links">
+      <a href="https://github.com/1kk449/AJPL-Launcher" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/1kk449/AJPL-Launcher/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="#top">回到顶部</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
