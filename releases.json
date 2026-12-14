@@ -1,19 +1,33 @@
 {
-  "generatedAt": "2026-12-13T10:48:24Z",
+  "generatedAt": "2026-12-14T13:49:23Z",
   "repo": "1kk449/AJPL-Launcher",
   "releases": [
     {
+      "tag": "v1.0.4-beta",
+      "name": "AJPL Launcher Beta 1.0.4",
+      "body": "更新了欢迎语，下载功能修复了已知问题。添加了Java下载",
+      "prerelease": true,
+      "publishedAt": "2026-12-14T13:49:13Z",
+      "url": "https://github.com/1kk449/AJPL-Launcher/releases/tag/v1.0.4-beta",
+      "installer": {
+        "name": "AJPL.v1.0.4-beta_Setup-Windows-x64.exe",
+        "url": "https://github.com/1kk449/AJPL-Launcher/releases/download/v1.0.4-beta/AJPL.v1.0.4-beta_Setup-Windows-x64.exe",
+        "size": 13904194,
+        "sha256": "a1688ae865f6088c2f9e2e267810c4b6272e68963b71536c8bce35a6feaa9f4c"
+      }
+    },
+    {
       "tag": "v1.0.3-beta",
       "name": "AJPL Launcher Beta 1.0.3",
-      "body": "",
+      "body": "紧急修改：在部分电脑前在打开应用时会因msvcp140.dll，vcruntime140.dll，vcruntime140_1.dll缺失弹出提示，此版本已经修复此问题。",
       "prerelease": true,
       "publishedAt": "2026-12-13T10:46:37Z",
       "url": "https://github.com/1kk449/AJPL-Launcher/releases/tag/v1.0.3-beta",
       "installer": {
         "name": "AJPL.v1.0.3-beta_Setup-Windows-x64.exe",
         "url": "https://github.com/1kk449/AJPL-Launcher/releases/download/v1.0.3-beta/AJPL.v1.0.3-beta_Setup-Windows-x64.exe",
-        "size": 13709348,
-        "sha256": "ded147f97aa09f95cd81d3aa16dbfef36c3e8384f8d2a2bcb7b4bdabdfeb8380"
+        "size": 14045656,
+        "sha256": "25e67837bcd294748fbb1a44aaffd202bf6ba178bc2116af6b1124864f65e45d"
       }
     },
     {
@@ -29,6 +43,15 @@
         "size": 13702374,
         "sha256": "d0405f74aa4f802ff278016fafe10879f4a34916b974c59cbf5121a997120df3"
       }
+    },
+    {
+      "tag": "Java",
+      "name": "Java",
+      "body": "Java",
+      "prerelease": false,
+      "publishedAt": "2026-12-14T11:57:01Z",
+      "url": "https://github.com/1kk449/AJPL-Launcher/releases/tag/Java",
+      "installer": null
     },
     {
       "tag": "v1.0.1-beta",
